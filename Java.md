@@ -69,4 +69,20 @@
 - 모든 글자 대문자로 표기, 단어별 구분은 언더바(_)로 함
    ex) DB_CONNECT_ID, MAX_NUM, MIN_NUM, ...
 
- 
+### 자동 형변환
+- 별도의 형변환을 하지 않아도 자동으로 형변환되는 것
+- byte -> short, char -> int -> long -> float -> double
+
+### 연산자
+#### 연산자 우선순위
+1. [], .
+1. expr++, expr--
+1. ++expr, --expr, +expr, -expr, !, (type)
+1. *, /, %
+1. +, -
+1. <, >, <=, >=, instanceof
+1. ==, !=
+1. &&
+1. ||
+1. ? expr : expr
+1. =, +=, -=, *=, /=, %=
