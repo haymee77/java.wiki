@@ -211,3 +211,38 @@ do {
     // 조건변화식;
 } while (조건식);
 ```
+
+#### break 키워드
+- 현재 속해있는 루프문의 실행을 멈추고 바로 빠져나옴
+- 루프문의 강제종료 명령어
+
+```java
+// 예
+class BreakBasic 
+{
+	public static void main(String[] args) {
+		int num = 1;
+		boolean search = false;
+
+		// 5와 7의 최소 공배수
+		while (num < 100) {
+			if (num % 5 == 0 && num % 7 == 0) {
+				search = true;
+				break;
+			}
+			num++;
+		}
+
+		if (search) {
+			System.out.println("찾는 정수: " + num);
+		} else {
+			System.out.println("찾지 못했습니다.");
+		}
+
+	}
+}
+```
+
+#### continue 키워드
+- 실행되는 순간 continue보다 아래쪽 실행문은 실행하지 않고, 루프문의 조건으로 올라감
+- 루프를 모두 돌지만, 모든 실행문을 실행하지는 않음
