@@ -52,9 +52,12 @@ String str2 = 123 + "";
 - 두 클래스는 사용법이 동일함
 - StringBuffer는 Thread-safe 함
 - StringBuilder는 Thread-safe 하지 않음(thread를 사용하지 않을 때 사용, 속도가 빠름)
+- 메모리 효율이 강조되는 프로그램이나 문자열 변화가 자주 일어나는 경우에만 사용
 
 #### StringBuilder/StringBuffer의 주요 메서드
-StringBuilder/StringBuffer append(모든 종류의 데이터) : 맨 뒤에 덧붙임
-StringBuilder/StringBuffer delete(int start, int end) : start 부터 end 까지 삭제
-StringBuilder/StringBuffer deleteCharAt(int index) : index 의 문자 삭제
-StringBuilder/StringBuffer insert(int offset, 모든 종류의 데이터) : offset 부터 덧붙임
+StringBuilder/StringBuffer append(모든 종류의 데이터) : 맨 뒤에 덧붙임  
+StringBuilder/StringBuffer delete(int start, int end) : start 부터 end 까지 삭제  
+StringBuilder/StringBuffer deleteCharAt(int index) : index 의 문자 삭제  
+StringBuilder/StringBuffer insert(int offset, 모든 종류의 데이터) : offset 부터 덧붙임  
+StringBuilder/StringBuffer reverse() : 문자열 거꾸로 뒤집음  
+String toString() : StringBuilder/StringBuffer를 String으로 변환하여 리턴  
