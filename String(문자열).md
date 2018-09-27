@@ -46,3 +46,15 @@ String str2 = 123 + "";
 
 // 방법 1이 속도가 더 빠름.. 왜?
 ```
+
+### StringBuffer와 StringBuilder
+- 변경이 자주 일어나는 문자열을 위한 클래스
+- 두 클래스는 사용법이 동일함
+- StringBuffer는 Thread-safe 함
+- StringBuilder는 Thread-safe 하지 않음(thread를 사용하지 않을 때 사용, 속도가 빠름)
+
+#### StringBuilder/StringBuffer의 주요 메서드
+StringBuilder/StringBuffer append(모든 종류의 데이터) : 맨 뒤에 덧붙임
+StringBuilder/StringBuffer delete(int start, int end) : start 부터 end 까지 삭제
+StringBuilder/StringBuffer deleteCharAt(int index) : index 의 문자 삭제
+StringBuilder/StringBuffer insert(int offset, 모든 종류의 데이터) : offset 부터 덧붙임
